@@ -9,13 +9,13 @@ from sklearn.metrics import accuracy_score, classification_report, confusion_mat
 import matplotlib.pyplot as plt
 
 # ==== 1) Veriyi oku
-df = pd.read_excel("ArizaKesisim - Copy.xlsx")  # dosya adını gerektiği gibi yaz
+df = pd.read_excel("ArizaKesisim - Copy.xlsx")  # dosya adı
 
 # ==== 2) Hedef kolon
-target_col = "ARIZA VAR/YOK"   # Excel’de 0/1 olarak güncelledin
+target_col = "ARIZA VAR/YOK"   # Excel’de 0/1 olarak güncelledim
 y = df[target_col].astype(int)
 
-# ==== 3) Dışlanacak kolonlar (isimle)
+# ==== 3) Dışlanacak kolonlar
 exclude_cols = [
     "BRANCH","CITY","DAY","DETECTION","DEVICE_SERIAL_NO","DEVICE_TYPE",
     "DISTRICT","FIRST_CONTACT","IDENTIFIER","INSERT_DATE",
